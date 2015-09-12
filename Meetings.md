@@ -4,6 +4,8 @@ date & time: **TBD**
 
 ### online group collaboration spaces
 
+https://w3c.github.io/modern-tooling
+
 * Chat
  * IRC: irc://irc.w3.org:6665/#rdfjs
  * Gitter: https://gitter.im/rdfjs
