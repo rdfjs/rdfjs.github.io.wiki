@@ -13,7 +13,7 @@ https://w3c.github.io/modern-tooling
 
 * Chat
  * IRC: irc://irc.w3.org:6665/#rdfjs
- * Gitter: https://gitter.im/rdfjs
+ * Gitter: https://gitter.im/rdfjs || https://gitter.im/rdfjs/rdfjs.org
 * List
  * mailto:public-rdfjs@w3.org
 * Wiki
