@@ -1,0 +1,31 @@
+## October 2015
+
+date & time: **TBD**
+
+### online group collaboration spaces
+
+* Chat
+ * IRC: irc://irc.w3.org:6665/#rdfjs
+ * Gitter: https://gitter.im/rdfjs
+* List
+ * mailto:public-rdfjs@w3.org
+* Wiki
+ * Mediawiki: http://www.w3.org/community/rdfjs/wiki/Main_Page
+ * Github repo: https://github.com/rdfjs/rdfjs.org
+* Website
+ * http://rdfjs.org
+* Issues & Actions
+ * https://github.com/rdfjs/rdfjs.org
+* Teleconferences
+ * ???
+
+### group meetings
+
+Proposal: monthly telecon
+
+### group charter
+
+Action: find editor
+
+### social media
+* https://twitter.com/rdfjs
