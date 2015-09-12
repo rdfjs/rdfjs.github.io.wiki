@@ -38,3 +38,14 @@ Action: find editor
 
 ### hacking
 * http://semdev.org
+
+
+## March 2015
+
+* https://lists.w3.org/Archives/Public/public-rdfjs/2015Mar/0010.html
+  * "Contemporary Messages Sorted by Thread"
+    https://lists.w3.org/Archives/Public/public-rdfjs/2015Mar/thread.html#msg10
+    * https://schema.org/EmailMessage
+    
+* https://lists.w3.org/Archives/Public/public-rdfjs/2015Apr/0000.html
+* https://text.allmende.io/p/rdfjs
