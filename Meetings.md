@@ -1,7 +1,7 @@
 **Table of Contents**
 
-* [2015-10: October 2015](October 2015)
-* [2015-03: March 2015](March 2015)
+* [2015-10: October 2015](#october-2015)
+* [2015-03: March 2015](#march-2015)
 
 ## October 2015
 
