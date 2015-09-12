@@ -19,7 +19,8 @@ https://w3c.github.io/modern-tooling
 * Issues & Actions
  * https://github.com/rdfjs/rdfjs.org
 * Teleconferences
- * ???
+ * https://talky.io/ [failed kickstarter to open source](https://www.kickstarter.com/projects/talky/talky-the-first-truly-simple-video-chat)
+ * https://meet.jit.si/
 
 #### new proposals
 * http://alioth.debian.org (new mailing list and git repository) [proposed by Jonas Smedegaard](https://lists.w3.org/Archives/Public/public-rdfjs/2015Sep/0016.html)
