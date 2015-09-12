@@ -47,11 +47,17 @@ Action: find editor
 
 ## March 2015
 
-* https://lists.w3.org/Archives/Public/public-rdfjs/2015Mar/0010.html
-  * "Contemporary Messages Sorted by Thread"
-    https://lists.w3.org/Archives/Public/public-rdfjs/2015Mar/thread.html#msg10
-    * https://schema.org/EmailMessage
+* List
+  * "Telecon March 26th 18:00UTC (tomorrow!)"
+    https://lists.w3.org/Archives/Public/public-rdfjs/2015Mar/0010.html
+    * "Contemporary Messages Sorted by Thread"
+      https://lists.w3.org/Archives/Public/public-rdfjs/2015Mar/thread.html#msg10
+      * https://schema.org/EmailMessage
     
-* https://lists.w3.org/Archives/Public/public-rdfjs/2015Apr/0000.html
-* [etherpad lite](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite) outline, objectives, tasks, field links:
-  https://text.allmende.io/p/rdfjs
+  * "Telecon March 26th 18:00UTC (tomorrow!)"
+    https://lists.w3.org/Archives/Public/public-rdfjs/2015Apr/0000.html
+* [etherpad lite](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
+  [live doc*](https://operational-transformation.github.io/what-is-ot.html):
+  * outline, objectives, tasks, field links:
+ 
+    https://text.allmende.io/p/rdfjs
