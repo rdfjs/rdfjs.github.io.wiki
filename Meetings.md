@@ -53,4 +53,5 @@ Action: find editor
     * https://schema.org/EmailMessage
     
 * https://lists.w3.org/Archives/Public/public-rdfjs/2015Apr/0000.html
-* https://text.allmende.io/p/rdfjs
+* [etherpad lite](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite) outline, objectives, tasks, field links:
+  https://text.allmende.io/p/rdfjs
