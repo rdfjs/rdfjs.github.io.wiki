@@ -5,7 +5,7 @@
 
 ## October 2015
 
-date & time: **TBD**
+date & time: [Doodle](http://doodle.com/poll/fxz8cvvw35gzkyrh)
 
 ### online group collaboration spaces
 
