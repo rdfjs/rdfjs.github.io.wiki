@@ -14,6 +14,27 @@ _TODO: explain and add pro/cons_
 
 ### Example
 
+```js
+// create a triple
+var triple = rdf.createTriple(
+  rdf.createNamedNode('http://example.org/cartoons#Tom'),
+  rdf.createNamedNode('http://xmlns.com/foaf/0.1/givenName'),
+  rdf.createLiteral('Tom', 'en')
+);
+```
+
+- SPO properties are: `.subject`, `.predicate`, `.object`
+- node type property is: `.interfaceName` [NamedNode|BlankNode|Literal]
+- values are accessible via: `.toString`, `.valueOf`, `.toNT`, see the [spec](http://www.w3.org/TR/rdf-interfaces/#nodes) for further details
+
+quads are implemented via dataset, called stores in the [RDF-Ext spec](http://bergos.github.io/rdf-ext-spec/#store)
+```js
+var graph = rdf.createGraph();
+graph.add(triple);
+var store = rdf.createStore();
+store.add('http://example.org/cartoons#TomAndJerry', graph);
+```
+
 ### Explanation
 
 ### Pros/Cons
