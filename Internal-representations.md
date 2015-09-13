@@ -24,4 +24,18 @@ var triple = {
 };
 ```
 
+**Explanation**
+
+construct  | expressed as | JavaScript example
+------------- | ------------- | ------------
+**IRI**  | plain JavaScript string | `'http://example.org/cartoons#Tom'`
+**literal** | string surrounded by `""` | `'"Tom"'`
+**literal with language** | string surrounded by `""`, and `'@'` in between | `'"Tom"@en'`
+**literal with datatype** | string surrounded by `""`, and `' ^^'` in between | `'"1"^^http://www.w3.org/2001/XMLSchema#integer'`
+**triple** | plain JavaScript object with `subject`, `predicate`, `object` keys | _(see above)_
+**quad** | plain JavaScript object with `subject`, `predicate`, `object`, `graph` keys | _(see above)_
+
+Note in particular that _no_ escaping is applied for literals.
+So the English literal `a"c` is represented internally as `'"a"c"@en'.
+
 _TODO: explain and add pro/cons_
