@@ -41,6 +41,11 @@ store.add('http://example.org/cartoons#TomAndJerry', graph);
 
 #### Pros
 
+- readable class and method names
+- Graph/Triple/Node parts are accessible in OO way
+- `.equals` method to compare Nodes, Triples and (planed) Graphs
+- well known JS methods to iterate, filter, test graphs
+
 #### Cons
 
 ## Plain object and string
