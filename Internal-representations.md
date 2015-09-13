@@ -50,10 +50,22 @@ construct  | expressed as | JavaScript example
 Note in particular that _no_ escaping is applied for literals.
 So the English literal `a"c` is represented internally as `'"a"c"@en'`.
 
+Finding out if something is a literal is done based on the first character of the string.
+
 ### Pros/Cons
 
 #### Pros
+- Creating IRIs and triples is as easy as creating strings and objects.
+- Shallow object hierarchy
+  - easy to access triple components
+  - fast creation
+- No class/prototype needed for IRIs, literals, triples (so no library needed to make objects)
 
 #### Cons
+- Literals have a special interpretation of JavaScript's regular strings
+  - will not look familiar to anybody
+- Requires special methods to separate value, datatype, and language of literals
+  - could be implemented as properties/methods on `String.prototype` though
+     - …but extending native prototypes should probably not be a default
 
-_TODO: add pro/cons_
+_TODO: add more pro/cons_
