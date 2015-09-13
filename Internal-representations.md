@@ -135,3 +135,28 @@ source: https://github.com/digitalbazaar/jsonld.js/issues/108#issuecomment-13545
 }
 ```
 
+### rdflib.js
+```js
+    Statement {subject: BlankNode, predicate: Symbol, object: Literal, why: BlankNode}
+```
+```js
+    {
+        "subject": {
+            "id": 0,
+            "value": "0"
+        },
+        "predicate": {
+            "uri": "http://www.w3.org/2000/01/rdf-schema#label",
+            "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "object": {
+            "value": "This Session",
+            "datatype": undefined,
+            "lang": undefined
+        },
+        "why": {
+            "id": 0,
+            "value": "0"
+        }
+    }
+```
