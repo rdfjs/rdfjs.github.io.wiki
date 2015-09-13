@@ -130,27 +130,3 @@ source: https://github.com/digitalbazaar/jsonld.js/issues/108#issuecomment-13545
 }
 ```
 
-
-### rdfllib.js
-
-JSON.stringify(g.statements[0], null, 4)
-
-```js
-    {
-        "subject": {
-            "id": 0,
-            "value": "0"
-        },
-        "predicate": {
-            "uri": "http://www.w3.org/2000/01/rdf-schema#label",
-            "value": "http://www.w3.org/2000/01/rdf-schema#label"
-        },
-        "object": {
-            "value": "This Session"
-        },
-        "why": {
-            "id": 0,
-            "value": "0"
-        }
-    }
-```
