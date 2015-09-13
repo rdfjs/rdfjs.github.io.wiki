@@ -118,6 +118,8 @@ Finding out if something is a literal is done based on the first character of th
   - easy to access triple components
   - fast creation
 - No class/prototype needed for IRIs, literals, triples (so no library needed to make objects)
+- IRIs and literals can be compared for equality with `===`
+  - given that they are simple strings, we can thus also compare any IRI/literal with a string
 
 #### Cons
 - Literals have a special interpretation of JavaScript's regular strings
