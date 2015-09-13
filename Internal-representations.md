@@ -23,11 +23,6 @@ var triple = rdf.createTriple(
 );
 ```
 
-- SPO properties are: `.subject`, `.predicate`, `.object`
-- node type property is: `.interfaceName` [NamedNode|BlankNode|Literal]
-- values are accessible via: `.toString`, `.valueOf`, `.toNT`, see the [spec](http://www.w3.org/TR/rdf-interfaces/#nodes) for further details
-
-quads are implemented via dataset, called stores in the [RDF-Ext spec](http://bergos.github.io/rdf-ext-spec/#store)
 ```js
 var graph = rdf.createGraph();
 graph.add(triple);
@@ -36,6 +31,11 @@ store.add('http://example.org/cartoons#TomAndJerry', graph);
 ```
 
 ### Explanation
+
+- Triple SPO properties are: `.subject`, `.predicate`, `.object`
+- Node type property is: `.interfaceName` [NamedNode|BlankNode|Literal]
+- values are accessible via: `.toString`, `.valueOf`, `.toNT`, see the [spec](http://www.w3.org/TR/rdf-interfaces/#nodes) for further details
+- quads are implemented as [RDF Datasets](http://www.w3.org/TR/rdf11-concepts/#section-dataset), called stores in the [RDF-Ext spec](http://bergos.github.io/rdf-ext-spec/#store)
 
 ### Pros/Cons
 
