@@ -137,7 +137,12 @@ source: https://github.com/digitalbazaar/jsonld.js/issues/108#issuecomment-13545
 
 ### rdflib.js
 ```js
-    Statement {subject: BlankNode, predicate: Symbol, object: Literal, why: BlankNode}
+    Statement {
+        subject: BlankNode, 
+        predicate: Symbol, 
+        object: Literal, 
+        why: BlankNode
+    }
 ```
 ```js
     {
