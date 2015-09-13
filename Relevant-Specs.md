@@ -1,0 +1,8 @@
+* [RDF 1.1 Concepts and Abstract Syntax](http://www.w3.org/TR/json-ld/)
+* [RDF Interfaces](http://www.w3.org/TR/rdf-interfaces/)
+* [JSON-LD 1.0](http://www.w3.org/TR/json-ld/)
+* [RDF 1.1 Turtle](http://www.w3.org/TR/turtle/)
+* [RDFa Core 1.1 - Third Edition](http://www.w3.org/TR/rdfa-core/)
+* [Microdata to RDF – Second Edition](http://www.w3.org/TR/microdata-rdf/)
+* [SPARQL 1.1 Query Language](http://www.w3.org/TR/sparql11-query/)
+* [The I-JSON Message Format (RFC7493)](https://tools.ietf.org/html/rfc7493)
