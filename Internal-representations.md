@@ -48,6 +48,10 @@ store.add('http://example.org/cartoons#TomAndJerry', graph);
 
 #### Cons
 
+- heavier than plain JS objects
+- requires complex nested function calls to create a triple from scratch
+- quads are only implemented as [RDF Datasets](http://www.w3.org/TR/rdf11-concepts/#section-dataset)
+
 ## Plain object and string
 [Source](https://github.com/RubenVerborgh/N3.js#triple-representation)
 
