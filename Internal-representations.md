@@ -44,8 +44,9 @@ construct  | expressed as | JavaScript example
 **literal** | string surrounded by `""` | `'"Tom"'`
 **literal with language** | string surrounded by `""`, and `'@'` in between | `'"Tom"@en'`
 **literal with datatype** | string surrounded by `""`, and `' ^^'` in between | `'"1"^^http://www.w3.org/2001/XMLSchema#integer'`
-**triple** | plain JavaScript object with `subject`, `predicate`, `object` keys | _(see above)_
-**quad** | plain JavaScript object with `subject`, `predicate`, `object`, `graph` keys | _(see above)_
+**blank node** | string starting with `_:`| `_:b3`
+**triple** | plain JavaScript object with `subject`, `predicate`, `object` keys | _(see large example above)_
+**quad** | plain JavaScript object with `subject`, `predicate`, `object`, `graph` keys | _(see large example above)_
 
 Note in particular that _no_ escaping is applied for literals.
 So the English literal `a"c` is represented internally as `'"a"c"@en'`.
