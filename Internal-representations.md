@@ -31,6 +31,11 @@ _TODO: explain and add pro/cons_
 var triple = {
   subject: 'http://example.org/cartoons#Tom',
   predicate: 'http://xmlns.com/foaf/0.1/givenName',
+  object: '"Tom"@en'
+};
+var quad = {
+  subject: 'http://example.org/cartoons#Tom',
+  predicate: 'http://xmlns.com/foaf/0.1/givenName',
   object: '"Tom"@en',
   graph: 'http://example.org/cartoons#TomAndJerry'
 };
@@ -65,7 +70,7 @@ Finding out if something is a literal is done based on the first character of th
 #### Cons
 - Literals have a special interpretation of JavaScript's regular strings
   - will not look familiar to anybody
-- Requires special methods to separate value, datatype, and language of literals
+- Requires [special methods](https://github.com/RubenVerborgh/N3.js#utility) to separate value, datatype, and language of literals
   - could be implemented as properties/methods on `String.prototype` though
      - …but extending native prototypes should probably not be a default
 
