@@ -28,6 +28,26 @@ var store = rdf.createStore();
 store.add('http://example.org/cartoons#TomAndJerry', graph);
 ```
 
+Representation used internal by the [reference implementation](https://github.com/bergos/rdf-interfaces) without methods:
+```js
+var triple = {
+  subject: {
+    interfaceName: 'NamedNode'
+    nominalValue: 'http://example.org/cartoons#Tom'
+  },
+  predicate: {
+    interfaceName: 'NamedNode'
+    nominalValue: 'http://xmlns.com/foaf/0.1/givenName'
+  },
+  object: {
+    interfaceName: 'Literal'
+    nominalValue: 'Tom'
+    language: 'en'
+    datatype: null
+  }
+};
+```
+
 ### Explanation
 
 - Triple SPO properties are: `.subject`, `.predicate`, `.object`
