@@ -8,6 +8,10 @@ _TODO: explain and add pro/cons_
 
 ### Ideas
 
+- close mapping of the [RDF-Model](http://www.w3.org/TR/rdf11-concepts/) to class names and methods
+- handles prefix mapping
+- [Environment](http://www.w3.org/TR/rdf-interfaces/#rdf-environment-interfaces) class can be used to handle different scopes
+
 ### Example
 
 ### Explanation
