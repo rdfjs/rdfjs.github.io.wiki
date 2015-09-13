@@ -75,3 +75,32 @@ Finding out if something is a literal is done based on the first character of th
      - …but extending native prototypes should probably not be a default
 
 _TODO: add more pro/cons_
+
+## Other
+
+### jsonld.js
+
+source: https://github.com/digitalbazaar/jsonld.js/issues/108#issuecomment-135452746
+
+```js
+{
+  "@default": [{
+    subject: {type: "IRI", value: "http://example.com/subject"},
+    predicate: {type: "IRI", value: "http://example.com/predicate"},
+    object: {type: "IRI", value: "http://example.com/object"}
+  }, {
+    subject: {type: "blank node", value: "_:b0"},
+    predicate: {type: "IRI", value: "http://example.com/predicate"},
+    object: {type: "literal", value: "foo", datatype: "http://www.w3.org/2001/XMLSchema#string"}
+  }, {
+    subject: {type: "IRI", value: "http://example.com/subject"},
+    predicate: {type: "IRI", value: "http://example.com/predicate"},
+    object: {type: "literal", value: "English", language: "en"}
+  }, {
+    subject: {type: "IRI", value: "http://example.com/subject"},
+    predicate: {type: "IRI", value: "http://example.com/predicate"},
+    object: {type: "literal", value: "5", datatype: "http://example.com/number"}
+  }],
+  "http://example.com/named-graph": [{ ... }]
+}
+```
