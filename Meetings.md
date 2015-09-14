@@ -34,6 +34,12 @@ https://w3c.github.io/modern-tooling
 
 Proposal: monthly telecon
 
+### group chairs
+
+> This group currently has no chairs. Please check boxes for individuals you wish to select as chairs, then push the Propose button at the bottom of the page.
+
+https://www.w3.org/community/about/tool/#choose-chair
+
 ### group charter
 
 Action: find editor
