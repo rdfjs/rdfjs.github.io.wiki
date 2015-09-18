@@ -32,3 +32,6 @@
  * https://github.com/mcollina/levelgraph-jsonld
 * https://github.com/alexmilowski
  * https://github.com/alexmilowski/green-turtle
+* https://github.com/niklasl
+ * https://github.com/niklasl/rdfa-lab
+ * https://github.com/niklasl/ldtr
