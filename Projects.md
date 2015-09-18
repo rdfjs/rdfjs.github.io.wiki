@@ -7,6 +7,8 @@
  * https://github.com/LinkedDataFragments/Server.js
 * https://github.com/digitalbazaar
  * https://github.com/digitalbazaar/jsonld.js
+ * https://github.com/digitalbazaar/jsonld-signatures
+ * https://github.com/digitalbazaar/bedrock#bedrockjsonld
 * https://github.com/shexSpec
  * https://github.com/shexSpec/shex.js
 * https://github.com/rdf-ext
