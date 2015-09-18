@@ -12,3 +12,4 @@
 * [SPARQL 1.1 Query Language](http://www.w3.org/TR/sparql11-query/)
 * [RDF Dataset Normalization](http://json-ld.org/spec/latest/rdf-dataset-normalization/)
 * [The I-JSON Message Format (RFC7493)](https://tools.ietf.org/html/rfc7493)
+* [JavaScript Object Notation (JSON) Text Sequences](https://tools.ietf.org/html/rfc7464)
