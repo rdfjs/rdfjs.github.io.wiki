@@ -3,6 +3,7 @@
 * [RDF-Ext](http://bergos.github.io/rdf-ext-spec/)
 * [JSON-LD 1.0](http://www.w3.org/TR/json-ld/)
 * [RDF 1.1 Turtle](http://www.w3.org/TR/turtle/)
+* [Notation3 (N3): A readable RDF syntax](http://www.w3.org/TeamSubmission/n3/)
 * [RDFa Core 1.1 - Third Edition](http://www.w3.org/TR/rdfa-core/)
 * [Microdata to RDF – Second Edition](http://www.w3.org/TR/microdata-rdf/)
 * [SPARQL 1.1 Query Language](http://www.w3.org/TR/sparql11-query/)
