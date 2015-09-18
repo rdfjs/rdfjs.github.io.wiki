@@ -5,6 +5,8 @@
  * https://github.com/LinkedDataFragments/jQuery-Widget.js
  * https://github.com/LinkedDataFragments/Client.js
  * https://github.com/LinkedDataFragments/Server.js
+* https://github.com/pietercolpaert
+ * https://github.com/pietercolpaert/jsonld-stream
 * https://github.com/digitalbazaar
  * https://github.com/digitalbazaar/jsonld.js
  * https://github.com/digitalbazaar/jsonld-signatures
