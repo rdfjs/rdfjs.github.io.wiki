@@ -1,0 +1,32 @@
+* https://github.com/linkeddata
+ * https://github.com/linkeddata/ldnode
+ * https://github.com/linkeddata/rdflib.js
+* https://github.com/LinkedDataFragments
+ * https://github.com/LinkedDataFragments/jQuery-Widget.js
+ * https://github.com/LinkedDataFragments/Client.js
+ * https://github.com/LinkedDataFragments/Server.js
+* https://github.com/digitalbazaar
+ * https://github.com/digitalbazaar/jsonld.js
+* https://github.com/shexSpec
+ * https://github.com/shexSpec/shex.js
+* https://github.com/rdf-ext
+ * https://github.com/rdf-ext/rdf-ext
+* https://github.com/bergos
+ * https://github.com/bergos/ldp
+ * https://github.com/bergos/ldapp
+ * https://github.com/bergos/hydra-core
+ * https://github.com/bergos/hydra-middleware
+* https://github.com/RubenVerborgh
+ * https://github.com/RubenVerborgh/N3.js
+* https://github.com/antoniogarrote
+ * https://github.com/antoniogarrote/rdfstore-js
+* https://github.com/nicola
+ * https://github.com/nicola/simplerdf
+* https://github.com/Acubed
+ * https://github.com/Acubed/node-rdf
+* https://github.com/mcollina
+ * https://github.com/mcollina/levelgraph
+ * https://github.com/mcollina/levelgraph-n3
+ * https://github.com/mcollina/levelgraph-jsonld
+* https://github.com/alexmilowski
+ * https://github.com/alexmilowski/green-turtle
