@@ -1,4 +1,4 @@
-* [RDF 1.1 Concepts and Abstract Syntax](http://www.w3.org/TR/json-ld/)
+* [RDF 1.1 Concepts and Abstract Syntax](http://www.w3.org/TR/rdf11-concepts/)
 * [RDF Interfaces](http://www.w3.org/TR/rdf-interfaces/)
 * [RDF-Ext](http://bergos.github.io/rdf-ext-spec/)
 * [JSON-LD 1.0](http://www.w3.org/TR/json-ld/)
