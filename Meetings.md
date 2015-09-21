@@ -44,6 +44,20 @@ https://www.w3.org/community/about/tool/#choose-chair
 
 Action: find editor
 
+The mission of the rdfjs Community Group is to coordinate development of a coherent RDF stack for javascript browser and stand-alone applications.
+This platform will address at least:
+* parsing standard formats like Turtle, Trig, and RDF/XML.
+* querying RDF data with SPARQL 1.1.
+and may include
+* classification and semantic validation with OWL 1.1
+* syntactic data validation with ShEx or SHACL.
+
+This group will examine use cases to make informed choices between:
+* accessor methods vs. fixed properties for triples and graphs.
+* streaming vs. promises for long-running functions.
+
+Deliverables: @@ not needed because it repeats the mission statement?
+
 ### social media
 * https://twitter.com/rdfjs
 
