@@ -1,6 +1,13 @@
 This page details different representations for IRIs, literals, triples, quads, and the likes.
 Its purpose is to understand each proposal and their pros and cons.
 
+# Requirements
+
+- low level API
+  - object/class definitions for nodes, triples, quads
+  - constructor/factory to create nodes, triples and quads with setters and getters support
+- internal representation can be different to the low level API
+
 ## RDF Interfaces
 [Source](http://www.w3.org/TR/rdf-interfaces/)
 
