@@ -196,3 +196,22 @@ source: https://github.com/digitalbazaar/jsonld.js/issues/108#issuecomment-13545
         }
     }
 ```
+
+## Comparison
+
+### subject, predicate, object
+
+rdf-interfaces  | jsonld.js | rdflib.js
+------------- | ------------- | -------------
+interfaceName  | type |
+nominalValue  | value | value/uri/id
+language  | language | lang
+datatype | datatype | datatype
+
+### node types
+
+rdf-interfaces  | jsonld.js | rdflib.js
+------------- | ------------- | -------------
+NamedNode  | IRI  | Symbol
+BlankNode  | blank node | BlankNode
+Literal  | literal |
