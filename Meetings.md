@@ -30,6 +30,12 @@ https://w3c.github.io/modern-tooling
 #### new proposals
 * http://alioth.debian.org (new mailing list and git repository) [proposed by Jonas Smedegaard](https://lists.w3.org/Archives/Public/public-rdfjs/2015Sep/0016.html)
 
+### workstreams (actionable)
+
+* [Representing triples and quads](https://github.com/rdfjs/rdfjs.org/wiki/Representing-triples-and-quads)
+* [Use cases](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases)
+* Mapping [Projects](https://github.com/rdfjs/rdfjs.org/wiki/Projects) (dependencies, contributions, specs, features)
+
 ### group meetings
 
 Proposal: monthly telecon
