@@ -1,6 +1,6 @@
-### creating triples
+### creating quads
 
-### consuming triples
+### consuming quads
 
 ### triple pattern search
 
@@ -10,6 +10,6 @@
 
 ### graph traversing
 
-### creating triples with a high level API
+### creating quads with a high level API
 
-### consuming triples with a high level API
+### consuming quads with a high level API
