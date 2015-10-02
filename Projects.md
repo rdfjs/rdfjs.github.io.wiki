@@ -1,3 +1,9 @@
+Original lists at:
+* http://www.w3.org/community/rdfjs/wiki/Main_Page#Projects
+* http://www.w3.org/community/rdfjs/wiki/Comparison_of_RDFJS_libraries
+
+## Links
+
 * https://github.com/linkeddata
  * https://github.com/linkeddata/ldnode
  * https://github.com/linkeddata/rdflib.js
