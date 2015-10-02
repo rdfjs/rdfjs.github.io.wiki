@@ -5,14 +5,14 @@ Its purpose is to understand each proposal and their pros and cons.
 
 use case | parsers | serializers | other libs | applications
 ------------- | ------------- | ------------- | ------------ | ------------
-creating triples | ++ | 0 | + | +
-consuming triples | 0 |++ | + | +
+creating quads | ++ | 0 | + | +
+consuming quads | 0 |++ | + | +
 triple pattern search | 0 | 0 | ++ | +
 RegEx search | 0 | 0 | + | +
 full text search | 0 | 0 | + | +
 graph traversing | 0 | 0 | + | +
-creating triples with a high level API | 0 | 0 | + | ++
-consuming triples with a high level API | 0 | 0 | + | ++
+creating quads with a high level API | 0 | 0 | + | ++
+consuming quads with a high level API | 0 | 0 | + | ++
 
 Requirements should be defined based on the evaluated uses cases.
 Parsers, serializers and other libs will be implemented by advanced users.
