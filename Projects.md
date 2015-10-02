@@ -28,6 +28,8 @@ Original lists at:
  * https://github.com/bergos/hydra-middleware
 * https://github.com/RubenVerborgh
  * https://github.com/RubenVerborgh/N3.js
+ * https://github.com/RubenVerborgh/SPARQL.js
+ * https://github.com/RubenVerborgh/HDT-Node
 * https://github.com/antoniogarrote
  * https://github.com/antoniogarrote/rdfstore-js
 * https://github.com/nicola
