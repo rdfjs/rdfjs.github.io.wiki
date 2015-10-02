@@ -34,7 +34,7 @@ https://w3c.github.io/modern-tooling
 
 * [Representing triples and quads](https://github.com/rdfjs/rdfjs.org/wiki/Representing-triples-and-quads)
 * [Use cases](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases)
-* Mapping [Projects](https://github.com/rdfjs/rdfjs.org/wiki/Projects) (dependencies, contributions, specs, features)
+* Mapping [Projects](https://github.com/rdfjs/rdfjs.org/wiki/Projects) (dependencies, [maintainers/contributors](https://www.w3.org/community/rdfjs/participants), [specs](https://github.com/rdfjs/rdfjs.org/wiki/Relevant-Specs), [features](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases))
 
 ### group meetings
 
