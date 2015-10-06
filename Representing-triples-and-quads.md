@@ -219,7 +219,7 @@ source: https://github.com/digitalbazaar/jsonld.js/issues/108#issuecomment-13545
 
 ## Comparison
 
-property names and enumerations used in internal representation of triples/quads in rdf-interfaces, jsonld.js, rdflib.js
+property names and values enumerations used in internal representation of triples/quads in rdf-interfaces, jsonld.js, rdflib.js
 
 ### subject, predicate, object
 
