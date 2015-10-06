@@ -9,6 +9,8 @@ date & time: [Doodle](http://doodle.com/poll/fxz8cvvw35gzkyrh)
 
 ### online group collaboration spaces
 
+Currently we don't have official communication channels except mailing list, we also have two wikis, we could use first 5 min of the meeting to agree at least on some of the common online collaboration spaces.
+
 https://w3c.github.io/modern-tooling
 
 * Chat
