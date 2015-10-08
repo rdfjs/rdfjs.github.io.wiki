@@ -38,6 +38,21 @@ https://w3c.github.io/modern-tooling
 * [Use cases](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases)
 * Mapping [Projects](https://github.com/rdfjs/rdfjs.org/wiki/Projects) (dependencies, [maintainers/contributors](https://www.w3.org/community/rdfjs/participants), [specs](https://github.com/rdfjs/rdfjs.org/wiki/Relevant-Specs), [features](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases))
 
+## Proposal: Representation task force
+by: @bergi & @RubenVerborgh
+- taskforce
+- use case
+- code snippets
+- target
+- definitions of common terms
+- low-level API used by parsers, by, serializers, and by high-level libraries
+- guideline for applications/parser developers to decide when to use low-level API or high level libraries
+- specification
+- specification test suite
+- discussion topics
+- callbacks / promises / …
+
+
 ### group meetings
 
 Proposal: monthly telecon
