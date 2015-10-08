@@ -38,7 +38,7 @@ https://w3c.github.io/modern-tooling
 * [Use cases](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases)
 * Mapping [Projects](https://github.com/rdfjs/rdfjs.org/wiki/Projects) (dependencies, [maintainers/contributors](https://www.w3.org/community/rdfjs/participants), [specs](https://github.com/rdfjs/rdfjs.org/wiki/Relevant-Specs), [features](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases))
 
-## Proposal: Representation task force
+### Proposal: Representation task force
 by: @bergi & @RubenVerborgh
 - taskforce
 - use case
