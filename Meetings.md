@@ -5,7 +5,11 @@
 
 ## October 2015
 
-date & time: [Doodle](http://doodle.com/poll/fxz8cvvw35gzkyrh)
+date & time: [2015-10-09T17:00Z](http://www.timeanddate.com/worldclock/fixedtime.html?msg=rdfjs+meeting&iso=20151009T17&p1=0)
+
+chatroom and scribe: [https://gitter.im/rdfjs/public](https://gitter.im/rdfjs/public)
+
+VoIP: G+ Hangouts
 
 ### online group collaboration spaces
 
