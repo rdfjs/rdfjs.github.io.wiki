@@ -40,15 +40,15 @@ https://w3c.github.io/modern-tooling
 
 ### Proposal: Representation task force
 by: @bergi & @RubenVerborgh
-- taskforce
+- taskforce: what & who
 - use case
 - code snippets
 - target
-- definitions of common terms
-- low-level API used by parsers, by, serializers, and by high-level libraries
-- guideline for applications/parser developers to decide when to use low-level API or high level libraries
-- specification
-- specification test suite
+  - definitions of common terms
+  - low-level API used by parsers, by, serializers, and by high-level libraries
+  - guideline for applications/parser developers to decide when to use low-level API or high level libraries
+  - specification
+  - specification test suite
 - discussion topics
 - callbacks / promises / …
 
