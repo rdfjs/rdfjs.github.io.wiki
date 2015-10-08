@@ -34,11 +34,11 @@ https://w3c.github.io/modern-tooling
 
 ### workstreams (actionable)
 
-* [Representing triples and quads](https://github.com/rdfjs/rdfjs.org/wiki/Representing-triples-and-quads)
-* [Use cases](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases)
+* [Representing triples and quads](https://github.com/rdfjs/rdfjs.org/wiki/Representing-triples-and-quads) (see Task Force)
+* [Use cases](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases) (see Task Force)
 * Mapping [Projects](https://github.com/rdfjs/rdfjs.org/wiki/Projects) (dependencies, [maintainers/contributors](https://www.w3.org/community/rdfjs/participants), [specs](https://github.com/rdfjs/rdfjs.org/wiki/Relevant-Specs), [features](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases))
 
-### Proposal: Representation task force
+### Proposal: Representation Task Force
 proposed by: @bergi & @RubenVerborgh
 - taskforce: what & who
 - use case
