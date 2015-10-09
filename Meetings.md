@@ -25,13 +25,13 @@ https://w3c.github.io/modern-tooling
 * Wiki
  * Mediawiki: http://www.w3.org/community/rdfjs/wiki/Main_Page (mediawiki syntax)
  * Github wiki of: https://github.com/rdfjs/rdfjs.org (markdown syntax + git access - enables use of http://git2prov.org/)
- * /wiki directory in: https://github.com/rdfjs/rdfjs.org (markdown syntax + git access - enables use of http://git2prov.org/)
+   * alternative: /wiki directory in: https://github.com/rdfjs/rdfjs.org
 * Website
  * http://rdfjs.org (registered by @l00mi)
    * will in visible way reference https://www.w3.org/community/rdfjs/
 * Issues & Actions
  * website: https://github.com/rdfjs/rdfjs.org
- * workstreams?
+ * workstreams? (Task Forces could make that choice independently)
 * Teleconferences
  * [MIT/WebEx](https://www.w3.org/2006/tools/wiki/WebExBestPractices) (official W3C, proprietary platform)
  * G+ Hangout (proprietary)
