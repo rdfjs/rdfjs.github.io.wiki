@@ -9,9 +9,9 @@ date & time: [2015-10-09T17:00Z](http://www.timeanddate.com/worldclock/fixedtime
 
 chatroom and scribe: [https://gitter.im/rdfjs/public](https://gitter.im/rdfjs/public)
 
-VoIP: G+ Hangouts
+VoIP: G+ Hangouts (link available in chatroom 10 min before call starts)
 
-### online group collaboration spaces
+### online group collaboration spaces (max 10 min)
 
 Currently we don't have official communication channels except mailing list, we also have two wikis, we could use first 5 min of the meeting to agree at least on some of the common online collaboration spaces.
 
@@ -19,24 +19,31 @@ https://w3c.github.io/modern-tooling
 
 * Chat
  * IRC: irc://irc.w3.org:6665/#rdfjs
- * Gitter: https://gitter.im/rdfjs || https://gitter.im/rdfjs/rdfjs.org
+ * Gitter: https://gitter.im/rdfjs/public
 * List
  * mailto:public-rdfjs@w3.org
 * Wiki
- * Mediawiki: http://www.w3.org/community/rdfjs/wiki/Main_Page
- * Github repo: https://github.com/rdfjs/rdfjs.org
+ * Mediawiki: http://www.w3.org/community/rdfjs/wiki/Main_Page (mediawiki syntax)
+ * Github wiki of: https://github.com/rdfjs/rdfjs.org (markdown syntax + git access)
+ * /wiki directory in: https://github.com/rdfjs/rdfjs.org (markdown syntax + git access)
 * Website
- * http://rdfjs.org
+ * http://rdfjs.org (registered by @l00mi)
+   * will in visible way reference https://www.w3.org/community/rdfjs/
 * Issues & Actions
- * https://github.com/rdfjs/rdfjs.org
+ * website: https://github.com/rdfjs/rdfjs.org
+ * workstreams?
 * Teleconferences
- * https://talky.io/ [failed kickstarter to open source](https://www.kickstarter.com/projects/talky/talky-the-first-truly-simple-video-chat)
- * https://meet.jit.si/
+ * [MIT/WebEx](https://www.w3.org/2006/tools/wiki/WebExBestPractices) (official W3C, proprietary platform)
+ * G+ Hangout (proprietary)
+ * https://talky.io/ ([failed kickstarter to open source](https://www.kickstarter.com/projects/talky/talky-the-first-truly-simple-video-chat))
+ * https://meet.jit.si/ ([open source](https://github.com/jitsi/jitsi-meet))
+* social media
+ * https://twitter.com/rdfjs (@elf-pavlik can share credentials)
 
 #### new proposals
 * http://alioth.debian.org (new mailing list and git repository) [proposed by Jonas Smedegaard](https://lists.w3.org/Archives/Public/public-rdfjs/2015Sep/0016.html)
 
-### workstreams (actionable)
+### workstreams (actionable) (max 40min)
 
 * [Representing triples and quads](https://github.com/rdfjs/rdfjs.org/wiki/Representing-triples-and-quads) (see Task Force)
 * [Use cases](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases) (see Task Force)
@@ -56,23 +63,13 @@ proposed by: @bergi & @RubenVerborgh (and @nicola)
   - callbacks / promises / …
 
 
-### group meetings
-
-Proposal: monthly telecon
-
-### group chairs
-
-> This group currently has no chairs. Please check boxes for individuals you wish to select as chairs, then push the Propose button at the bottom of the page.
-
-https://www.w3.org/community/about/tool/#choose-chair
-
-### group charter
+### group charter (max 5min)
 
 Action: find editor
 
 The mission of the rdfjs Community Group is to coordinate development of a coherent RDF stack for javascript browser and stand-alone applications.
 This platform will address at least:
-* parsing standard formats like Turtle, Trig, and RDF/XML.
+* parsing [standard formats](http://www.w3.org/TR/rdf11-new/#section-serializations) like JSON-LD, Turtle, Trig, RDFa and RDF/XML.
 * querying RDF data with SPARQL 1.1.
 and may include
 * classification and semantic validation with OWL 1.1
@@ -84,10 +81,19 @@ This group will examine use cases to make informed choices between:
 
 Deliverables: @@ not needed because it repeats the mission statement?
 
-### social media
-* https://twitter.com/rdfjs
+### misc (max 5min)
 
-### hacking
+#### group meetings
+
+Proposal: monthly telecon
+
+#### group chairs
+
+> This group currently has no chairs. Please check boxes for individuals you wish to select as chairs, then push the Propose button at the bottom of the page.
+
+https://www.w3.org/community/about/tool/#choose-chair
+
+#### hacking
 * http://semdev.org
 
 
