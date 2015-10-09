@@ -24,8 +24,8 @@ https://w3c.github.io/modern-tooling
  * mailto:public-rdfjs@w3.org
 * Wiki
  * Mediawiki: http://www.w3.org/community/rdfjs/wiki/Main_Page (mediawiki syntax)
- * Github wiki of: https://github.com/rdfjs/rdfjs.org (markdown syntax + git access)
- * /wiki directory in: https://github.com/rdfjs/rdfjs.org (markdown syntax + git access)
+ * Github wiki of: https://github.com/rdfjs/rdfjs.org (markdown syntax + git access - enables use of http://git2prov.org/)
+ * /wiki directory in: https://github.com/rdfjs/rdfjs.org (markdown syntax + git access - enables use of http://git2prov.org/)
 * Website
  * http://rdfjs.org (registered by @l00mi)
    * will in visible way reference https://www.w3.org/community/rdfjs/
