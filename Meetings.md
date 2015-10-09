@@ -39,6 +39,8 @@ https://w3c.github.io/modern-tooling
  * https://meet.jit.si/ ([open source](https://github.com/jitsi/jitsi-meet))
 * social media
  * https://twitter.com/rdfjs (@elf-pavlik can share credentials)
+* misc
+ * **please consider making visibility of your membership in github orga public!** (ATM only 7/24 ) https://github.com/orgs/rdfjs/people
 
 #### new proposals
 * http://alioth.debian.org (new mailing list and git repository) [proposed by Jonas Smedegaard](https://lists.w3.org/Archives/Public/public-rdfjs/2015Sep/0016.html)
