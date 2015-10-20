@@ -14,3 +14,4 @@
 - Topics that require input from the community will be discussed on the mailing list (e.g. use cases)
 
 ## Meetings
+- Every week on Friday at [4pm CET](http://www.thetimezoneconverter.com/?t=4:00%20pm&tz=Brussels), starting 30 October 2015.
