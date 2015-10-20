@@ -1,10 +1,16 @@
 ## Purpose
 - Design a JavaScript-idiomatic representation of IRIs/literals/triples/quads that is interchangeable across implementations
+- Define standards for parsers, serializers and low-level libraries that operate on triple level
 
 ## Goals
 - Collect use cases and code snippets
   - to find out typical usage patterns the design should support
 - Create a specification
 - Create a test suite
+
+## Participation
+- The core members should have time to join the weekly 1h meeting
+- The task force will give status updates in the monthly rdfjs meeting and the rdfjs mailing list with the possibility to discuss topics for none core members
+- Topics that require input from the community will be discussed on the mailing list (e.g. use cases)
 
 ## Meetings
