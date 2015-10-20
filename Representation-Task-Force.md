@@ -1,6 +1,6 @@
 ## Purpose
 - Design a JavaScript-idiomatic representation of IRIs/literals/triples/quads that is interchangeable across implementations
-- Define specificaitons for parsers, serializers and low-level libraries that operate on triple level
+- Define specifications for parsers, serializers and low-level libraries that operate on triple level
 
 ## Goals
 - Collect use cases and code snippets
