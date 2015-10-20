@@ -1,3 +1,5 @@
+# RDF
+* [RDF Primer: High-level overview of RDF](http://www.w3.org/TR/rdf-primer/)  **[rdf-primer]**
 * [RDF 1.1 Concepts and Abstract Syntax](http://www.w3.org/TR/rdf11-concepts/) **[rdf11-concepts]**
 * [RDF Interfaces](http://www.w3.org/TR/rdf-interfaces/) **[rdf-interfaces]**
 * [RDF-Ext](http://bergos.github.io/rdf-ext-spec/)
@@ -8,8 +10,15 @@
 * [RDF 1.1 Turtle](http://www.w3.org/TR/turtle/) **[turtle]**
 * [Notation3 (N3): A readable RDF syntax](http://www.w3.org/TeamSubmission/n3/)
 * [RDFa Core 1.1 - Third Edition](http://www.w3.org/TR/rdfa-core/) **[rdfa-core]**
+* [RDFa API](http://www.w3.org/TR/rdf-api/) **[RDF API]**
 * [Microdata to RDF – Second Edition](http://www.w3.org/TR/microdata-rdf/) **[microdata-rdf]**
 * [SPARQL 1.1 Query Language](http://www.w3.org/TR/sparql11-query/) **[sparql11-query]**
 * [RDF Dataset Normalization](http://json-ld.org/spec/latest/rdf-dataset-normalization/)
 * [The I-JSON Message Format (RFC7493)](https://tools.ietf.org/html/rfc7493) **[rfc7493]**
 * [JavaScript Object Notation (JSON) Text Sequences](https://tools.ietf.org/html/rfc7464) **[rfc7464]**
+
+# Tangential technologies
+* [HTML](http://tools.ietf.org/html/rfc2616) **[RFC 2616]**
+* [URI standard (7-bit encoding of IRIs)](http://tools.ietf.org/html/rfc3986) **[RFC 3986]**
+* [IRI standard (Unicode encoding of URIs)](http://tools.ietf.org/html/rfc3987) **[RFC 3987]**
+* [JSON](http://tools.ietf.org/html/rfc4627) **[RFC 4627]**
