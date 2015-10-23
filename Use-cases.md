@@ -9,6 +9,8 @@ It can also take a prefix map as input, and can give a prefix map as output.
 // TODO: example code
 ```
 
+Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
+
 ## TriG serializer
 A TriG serializer takes as input a stream of quads, and outputs a stream of TriG.
 It can also take a prefix map as input, and formatting settings.
@@ -17,6 +19,7 @@ It can also take a prefix map as input, and formatting settings.
 // TODO: example code
 ```
 
+Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
 
 ## Regex object value search
 
@@ -26,6 +29,7 @@ For wildcard searches Regex can be used to search in graphs/datasets for matchin
 graph.match(null, null, new RegEx('.*test.*'))
 ```
 
+Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
 
 ## Gremlin language to query graphs/datasets
 
@@ -36,6 +40,8 @@ To traverse complex graphs the gremlin language could be used.
 gremlin> g.V().has('s:name','Die Hard').inE('s:rated').values('s:stars').mean()
 ```
 
+Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
+
 ## Parsers with debug information
 
 Parsers can produce addition debug information, like line and column number or DOM element for HTML based formats, that should be attached to nodes/triples.
@@ -45,3 +51,5 @@ Parsers can produce addition debug information, like line and column number or D
 ```
 // TODO: example code
 ```
+
+Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
