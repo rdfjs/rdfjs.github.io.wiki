@@ -35,3 +35,13 @@ To traverse complex graphs the gremlin language could be used.
 // Draft
 gremlin> g.V().has('s:name','Die Hard').inE('s:rated').values('s:stars').mean()
 ```
+
+## Parsers with debug information
+
+Parsers can produce addition debug information, like line and column number or DOM element for HTML based formats, that should be attached to nodes/triples.
+
+[ShExDemo](http://www.w3.org/2013/ShEx/FancyShExDemo.html?schemaURL=Examples%2FIssue-simple-annotated.shex&dataURL=test%2FIssue-pass-date.ttl&starting-nodes=%3CIssue1%3E&colorize=true), [Green Turtle](https://github.com/alexmilowski/green-turtle)
+
+```
+// TODO: example code
+```
