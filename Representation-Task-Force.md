@@ -17,6 +17,6 @@
 - Every week on Friday at [4pm CET](http://www.thetimezoneconverter.com/?t=4:00%20pm&tz=Brussels), starting 30 October 2015.
 
 ## Members
-- @bergos
-- @RubenVerborgh
+- Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
+- Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
 - add your name
