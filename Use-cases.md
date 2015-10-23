@@ -1,27 +1,37 @@
-### creating quads
+Please add your own use cases to this list.
 
-### consuming quads
+## Turtle parser
 
-### triple pattern search
+A Turtle parser takes as input a Turtle stream, and gives as output a stream of triples.
+It can also take a prefix map as input, and can give a prefix map as output.
 
-* [LevelGraph: Searches](https://github.com/mcollina/levelgraph#searches)
+```
+// TODO: example code
+```
 
-### RegEx search
+## TriG serializer
+A TriG serializer takes as input a stream of quads, and outputs a stream of TriG.
+It can also take a prefix map as input, and formatting settings.
 
-### full text search
+```
+// TODO: example code
+```
 
-### graph traversing
 
-* [LevelGraph: Navigator API](https://github.com/mcollina/levelgraph#navigator-api)
+## Regex object value search
 
-### creating quads with a high level API
+For wildcard searches Regex can be used to search in graphs/datasets for matching triples.
 
-### consuming quads with a high level API
+```
+graph.match(null, null, new RegEx('.*test.*'))
+```
 
-### reasoning
 
-### UI binding
+## Gremlin language to query graphs/datasets
 
-### Editing/Debugging
+To traverse complex graphs the gremlin language could be used.
 
-examples: [ShExDemo](http://www.w3.org/2013/ShEx/FancyShExDemo.html?schemaURL=Examples%2FIssue-simple-annotated.shex&dataURL=test%2FIssue-pass-date.ttl&starting-nodes=%3CIssue1%3E&colorize=true), [Green Turtle](https://code.google.com/p/green-turtle/)
+```
+// Draft
+gremlin> g.V().has('s:name','Die Hard').inE('s:rated').values('s:stars').mean()
+```
