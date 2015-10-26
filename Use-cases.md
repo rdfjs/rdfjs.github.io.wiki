@@ -53,3 +53,44 @@ Parsers can produce addition debug information, like line and column number or D
 ```
 
 Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
+
+## Local copy of graph with post sync
+
+A portion of a graph is copied to a non-persistent storage for modifications, either from a server or locally. After the modifications are done (probably validated by the user) it is possible to sync the portion back to the origin graph.
+
+```
+// TODO: example code
+```
+
+Michael Luggen ([@l00mi](https://github.com/l00mi/))
+
+## Client graph in sync with server graph
+
+Either per pull or through websockets per push the server keeps the local graph (or subgraph of it) in sync with persistent representation on the server.
+
+```
+// TODO: example code
+```
+
+Michael Luggen ([@l00mi](https://github.com/l00mi/))
+
+## [Functional Reactive Programming](https://en.wikipedia.org/wiki/Functional_reactive_programming) for Graphs
+
+Using a graph as a reactive data source. As a common data model for a JS application changes of the graph get propagated to all current active views in the interface. The graph representation needs for this use case to throw events for new changes.
+
+### References:
+
+https://www.meteor.com/tracker (Meteor Implementation in JS)
+
+https://github.com/meteor/meteor/wiki/Tracker-Manual (Extensive Manual)
+
+https://www.meteor.com/blaze (Templating on top of Tracker)
+
+https://facebook.github.io/react/ (Facebook Implementation in JS)
+
+```
+// TODO: example code
+```
+
+Michael Luggen ([@l00mi](https://github.com/l00mi/))
+
