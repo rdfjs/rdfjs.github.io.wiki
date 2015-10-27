@@ -18,5 +18,5 @@
 
 ## Members
 - Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
-- Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
-- add your name
+- Ruben Verborgh ([@RubenVerborgh](https://github.com/RubenVerborgh/))
+- Michael Luggen ([@l00mi](https://github.com/l00mi/))
