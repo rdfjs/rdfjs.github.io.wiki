@@ -19,8 +19,12 @@ Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
 A TriG serializer takes as input a stream of quads, and outputs a stream of TriG.
 It can also take a prefix map as input, and formatting settings.
 
+[N3.js writer](https://github.com/RubenVerborgh/N3.js/blob/v0.4.5/lib/N3Writer.js#L85-L88)
 ```
-// TODO: example code
+this._write((this._subject === null ? '' : '.\n') +
+            this._encodeSubject(this._subject = subject) + ' ' +
+            this._encodePredicate(this._predicate = predicate) + ' ' +
+            this._encodeObject(object), done);
 ```
 
 Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
