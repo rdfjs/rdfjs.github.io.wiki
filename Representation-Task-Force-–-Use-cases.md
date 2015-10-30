@@ -33,8 +33,18 @@ Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
 A SPARQL query engine takes as input a SPARQL query,
 and outputs either a stream of mappings or a stream of quads.
 
-```
-// TODO: example code
+[Linked Data Fragments Client](https://github.com/LinkedDataFragments/Client.js/blob/v1.3.1/lib/util/RdfUtil.js#L136-L157)
+```JavaScript
+if (util.isVariableOrBlank(left)) {
+  if (!(left in mapping))
+    mapping[left] = right;
+  else if (right !== mapping[left])
+    throw new Error(['Cannot bind', left, 'to', right,
+                     'because it was already bound to', mapping[left] + '.'].join(' '));
+}
+else if (left !== right) {
+  throw new Error(['Cannot bind', left, 'to', right].join(' '));
+}
 ```
 
 Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
