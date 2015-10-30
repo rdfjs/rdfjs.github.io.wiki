@@ -6,7 +6,7 @@ A Turtle parser takes as input a Turtle stream, and gives as output a stream of 
 It can also take a prefix map as input, and can give a prefix map as output.
 
 [N3.js parser](https://github.com/RubenVerborgh/N3.js/blob/v0.4.5/lib/N3Parser.js#L452-L457)
-```
+```JavaScript
 this._callback(null, { subject:   subject,
                        predicate: this._predicate,
                        object:    this._object,
