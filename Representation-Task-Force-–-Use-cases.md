@@ -21,6 +21,16 @@ It can also take a prefix map as input, and formatting settings.
 
 Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
 
+## SPARQL query engine
+A SPARQL query engine takes as input a SPARQL query,
+and outputs either a stream of mappings or a stream of quads.
+
+```
+// TODO: example code
+```
+
+Ruben Verborgh ([@RubenVerborgh](github.com/RubenVerborgh/))
+
 ## Regex object value search
 
 For wildcard searches Regex can be used to search in graphs/datasets for matching triples.
