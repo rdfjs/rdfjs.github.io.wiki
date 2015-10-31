@@ -156,3 +156,34 @@ stream.on('data', function(data) {
 ```
 
 elf Pavlik ([@elf-pavlik](https://github.com/elf-pavlik)) 
+
+## Data-Aware CMS
+
+In its simplest form, a blog engine.
+
+User launches page, enters content (HTML, markdown, whatever), adds data annotations, clicks __Post__.
+System augments data as appropriate (e.g. from links embedded in content), publishes material on web.
+
+- @danja
+
+## Templating Engine
+
+*Not strictly a use case, but nice-to-have*
+
+I've been getting a **lot** of mileage out of using Mustache templating (Hogan engine) inside SPARQL queries/inserts in the browser. Running those against a remote SPARQL 1.1 store. Already built a simple Wiki that way, currently working on a vocab editor, same technique. It actually bypasses the need for an RDF representation in-browser.
+
+*But*, the mustache side of it is only really doing string replacement, with conditionals & simple loops. Given the way RDFJS seems to be headed, support for such operations is likely to be built into the API, at a more RDF/SPARQL-aware level. So flip out mustache, flip in RDFJS.
+
+- @danja
+
+## Changelog Support
+
+*Not strictly a use case, but nice-to-have*
+
+An easy way of monitoring changes to the graph(s) in use, allowing for change reversion etc.
+
+A prerequisite would be some form of diff. Somewhere - Apache libs? - RetoBG put a decent algorithm (RDF Molecules based think) for rdfdiff, implemented in Java. I've recently been toying with a quick & dirty approach: make a quasi-canonical representation as ntriples, do a line-by-line diff. (Bit stupid when it comes to bnodes, but probably adequate for my current needs). 
+
+All stuff that could be a simple layer on top of what's already been proposed for rdfjs, hopefully done reasonably efficiently.
+
+- @danja
