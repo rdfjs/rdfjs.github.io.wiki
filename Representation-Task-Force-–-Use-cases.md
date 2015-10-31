@@ -159,6 +159,10 @@ elf Pavlik ([@elf-pavlik](https://github.com/elf-pavlik))
 
 ## Data-Aware CMS
 
+*I heard about the call for use cases from a mail after the original post, misunderstood thinking it was for general rdfjs. Just discovered the actual purpose :) But most is still valid here I reckon, with minor tweaking*
+
+**Tweak** - call it having the ability to pass data between two separate Data-Aware CMSs...
+
 In its simplest form, a blog engine.
 
 User launches page, enters content (HTML, markdown, whatever), adds data annotations, clicks __Post__.
