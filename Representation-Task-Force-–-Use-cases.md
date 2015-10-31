@@ -191,3 +191,9 @@ A prerequisite would be some form of **diff**. Somewhere - Apache libs? - RetoBG
 All stuff that could be a simple layer on top of what's already been proposed for rdfjs, hopefully done reasonably efficiently.
 
 - Danny Ayers ([@danja](https://github.com/danja))
+
+## Reasoning: asserted or inferred triple?
+
+Keeping reasoners in mind, triple/quad representation could provide an easy way to distinguishing those asserted from inferred ones. 
+
+elf Pavlik ([@elf-pavlik](https://github.com/elf-pavlik)) 
