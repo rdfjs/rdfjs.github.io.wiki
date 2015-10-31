@@ -18,7 +18,7 @@
 * [JavaScript Object Notation (JSON) Text Sequences](https://tools.ietf.org/html/rfc7464) **[rfc7464]**
 
 # Tangential technologies
-* [HTML](http://tools.ietf.org/html/rfc2616) **[RFC 2616]**
+* [HTTP/1.1](http://tools.ietf.org/html/rfc2616) **[RFC 2616]**
 * [URI standard (7-bit encoding of IRIs)](http://tools.ietf.org/html/rfc3986) **[RFC 3986]**
 * [IRI standard (Unicode encoding of URIs)](http://tools.ietf.org/html/rfc3987) **[RFC 3987]**
 * [JSON](http://tools.ietf.org/html/rfc4627) **[RFC 4627]**
