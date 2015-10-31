@@ -122,3 +122,37 @@ https://facebook.github.io/react/ (Facebook Implementation in JS)
 
 Michael Luggen ([@l00mi](https://github.com/l00mi/))
 
+## Persisting data indexed for fast searches
+
+[LevelGraph](http://levelgraph.io) uses [hexastore](http://www.vldb.org/pvldb/1/1453965.pdf) approach for indexing stored triples. Following this approach, LevelGraph uses six indices for every triple, in order to access them as fast as it is possible.
+
+Currently both [LevelGraph-N3](https://github.com/mcollina/levelgraph-n3) and [LevelGraph-JSONLD](https://github.com/mcollina/levelgraph-jsonld) use N3.js representation of triples when storing them. As of today LevelGraph doesn't provide free text search and matching literals requires providing exact datatype or language tag.
+
+```js
+var db = level('your_database')
+var triple = JSON.stringify({
+  subject: 'A', predicate: 'C', object: 'B'
+})
+db.batch([
+  { key: 'spo::A::C::B', value: triple, type: 'put' },
+  { key: 'sop::A::B::C', value: triple, type: 'put' },
+  { key: 'ops::B::C::A', value: triple, type: 'put' },
+  { key: 'osp::B::A::C', value: triple, type: 'put' },
+  { key: 'pso::C::A::B', value: triple, type: 'put' },
+  { key: 'pos::C::B::A', value: triple, type: 'put' }
+])
+```
+
+```js
+var db = level('your_database')
+var stream = db.createReadStream({
+  start: 'pso::C::',
+  end:   'pso::C::\xff'
+})
+
+stream.on('data', function(data) {
+  console.log(data.value)
+})
+```
+
+elf Pavlik ([@elf-pavlik](https://github.com/elf-pavlik)) 
