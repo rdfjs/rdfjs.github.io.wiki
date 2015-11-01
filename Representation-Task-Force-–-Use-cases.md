@@ -235,3 +235,25 @@ console.log(profile.name)
 ```
 
 Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
+
+## Graph traversing
+
+It should be possible to traverse graphs in a JS way. Gremlin is a generic graph traversing language. A more RDF/JS specific implementation would allow more readable code.
+
+[Clownface](https://github.com/rdf-ext/clownface)
+
+```
+var profile = new clownface.Graph(profileGraph, webId)
+
+// lists all foaf:knows -> foaf:name in the same graph
+console.log(profile.out('foaf:knows').out('foaf:name').literal().join())
+
+var profile = new clownface.Store(ldpStore)
+
+// lists all foaf:knows -> foaf:name, but jumps to the other profiles
+profile.jump(webId).out('foaf:knows').jump().out('foaf:name').literal().then(function (names) {
+  console.log(names.join())
+})
+```
+
+Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
