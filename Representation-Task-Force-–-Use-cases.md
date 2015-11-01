@@ -211,3 +211,13 @@ graph.textSearch('searchstring')
 ```
 
 Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
+
+## Node type variable
+
+SPARQL engines and also LDP Patch implementations require a special node type for variables.
+
+```
+//TODO
+```
+
+Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
