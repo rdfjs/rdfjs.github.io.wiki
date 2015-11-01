@@ -197,3 +197,17 @@ All stuff that could be a simple layer on top of what's already been proposed fo
 Keeping reasoners in mind, triple/quad representation could provide an easy way to distinguishing those asserted from inferred ones. 
 
 elf Pavlik ([@elf-pavlik](https://github.com/elf-pavlik)) 
+
+## Full text search
+
+A full text search graph implementation with the graph interface and additional methods for full text search would keep the memory usage low, because there are no copy operations. That requires a way to give the constructor to any library that produces triples/graphs.
+
+```
+var parser = new Parser({rdf: FullTextSearchGraph})
+
+parser.parse(textStream).then(function (graph) {
+graph.textSearch('searchstring')
+})
+```
+
+Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
