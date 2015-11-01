@@ -221,3 +221,17 @@ SPARQL engines and also LDP Patch implementations require a special node type fo
 ```
 
 Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
+
+## Graph to object mapping
+
+To handle graph data in a JS way, there should a wrapper around a graph that creates dynamically setters and getters to read/write the graph data. Prefixes can be also mapped to properties.
+
+[SimpleRDF](https://github.com/nicola/simplerdf/)
+
+```
+var profile = new SimpleRdf(profileGraph, {'': 'http://xmlns.com/foaf/0.1/'})
+
+console.log(profile.name)
+```
+
+Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
