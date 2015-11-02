@@ -120,7 +120,15 @@ https://facebook.github.io/react/ (Facebook Implementation in JS)
 // TODO: example code
 ```
 
-Michael Luggen ([@l00mi](https://github.com/l00mi/))
+## UI Events and UI State as RDF
+In the Functional Reactive Programming idea, the RDF graph(s) would be updated when some event is received.
+If the UI Events and the UI State (e.g., of the browser) are represented as reactive RDF sources themselves, the logic may be represented entirely on top of the RDF data model (e.g., with SPARQL rules). 
+
+```
+// TODO: example code
+```
+
+Miguel Ceriani ([@miguel76](https://github.com/miguel76/))
 
 ## Persisting data indexed for fast searches
 
