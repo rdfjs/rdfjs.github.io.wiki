@@ -236,6 +236,19 @@ console.log(profile.name)
 
 Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
 
+## Javascript object to RDF Graph mapping
+
+JSON-LD contexts allow a subset of Javascript objects (JSON structures) to be represented as RDF.
+Specifically, JSON is acyclic, while RDF can have cycles.
+The subset of Javascript objects that can be transformed to RDF could be extended to the ones having cyclic references too, possibly still using JSON-LD contexts.
+That way Javascript structures having backlinks could be represented in RDF without resorting to more complex transformation techniques.
+
+```
+TODO: code example
+```
+
+Miguel Ceriani ([@miguel76](https://github.com/miguel76/))
+
 ## Graph traversing
 
 It should be possible to traverse graphs in a JS way. Gremlin is a generic graph traversing language. A more RDF/JS specific implementation would allow more readable code.
