@@ -257,3 +257,64 @@ profile.jump(webId).out('foaf:knows').jump().out('foaf:name').literal().then(fun
 ```
 
 Thomas Bergwinkl ([@bergos](https://github.com/bergos/))
+
+## RDF Data Layer for Client Applications
+
+JavaScript client apps become more-and-more sophisticated -- especially in the Browser -- which enforces a layered architecture
+to keep state and state synchronization manageable. Handling RDF data on the client incurs specific challenges that could be solved
+in a dedicated layer. This "data layer" described here is neither concerned with how resources are loaded (through a REST API for example),
+nor with how the application maintains its state, it's a layer in between.
+
+I envision the aspects to be covered by this layer described in the following.
+To every aspect I provide an example use-case.
+
+__Transformation__:
+Transform between the various RDF serialization formats.
+
+UC: Data read from a restul API in RDF/XML serialization is parsed and merged into the data layer's local graph.
+
+UC: A sub-graph must be written back to a restful API which accepts only the turtle serialization.
+
+__Shaping/Framing__:
+Expose resources according to a desired form, in the case of JSON-LD through framing [1].
+For other RDF serializations I'm not aware of something equivalent.
+
+UC: A JS app using an MV* framework with some data binding mechanism is binding to properties of
+resources in the data layer, exposed in JSON format. The bindings are static and rely on
+object structure and property names. Therefore, the JSON-LD inherit polymorphy must be overcome.
+
+UC: Data which has to be written back to a restful API must follow a certain shape.
+The data layer generates this shape from the local graph and the shape definition.
+
+__Validation__:
+Resources can be validated against a constraint specified in an appropriate language like SHACL [2].
+
+UC: Data input by users through a GUI is validated against a schema noted in SHACL.
+
+__Automated UI Generation__:
+Resource constraints (+ additional information) can be used to dynamically generate intuitive and easy to use GUIs.
+
+UC: An application consuming a REST API can generically render forms to prompt for user
+input to drive API operations. The API provides a specification in form of a SHACL shape
+describing validation rules for the provided operations. The data layer can be consulted
+for a specification that is sufficient to generate a GUI.
+
+__l10n__:
+The data layer is aware of `rdf:langString`s and for read access it's possible to specify the desired translation.
+When adding new resources or modifying existing ones, the layer merges them back accordingly.
+
+UC: A restful API provides properties in resources as JSON-LD language containers.
+The application is only interested  in a single language. The data layer can be asked to flatten the
+corresponding properties so that the client application can bind to the properties just by name,
+without considering the language keys.
+
+Additional concerns that _might_ make sense to be solved in some way:
+
+- Actual state synchronization
+- Caching
+- Querying
+
+[1] http://json-ld.org/spec/latest/json-ld-framing/
+[2] http://w3c.github.io/data-shapes/shacl/
+
+Thomas Hoppe ([@vanthome](https://github.com/vanthome/)) 
