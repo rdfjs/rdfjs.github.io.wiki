@@ -130,6 +130,12 @@ If the UI Events and the UI State (e.g., of the browser) are represented as reac
 
 Miguel Ceriani ([@miguel76](https://github.com/miguel76/))
 
+## Component-based UIs to view, edit and browse RDF-based Data
+It addresses building reusable UI Web Components to view, edit and browse RDF data.
+[LD-R](http://ld-r.org) framework employs ReactJS components in an isomorphic software architecture to realize the vision of Adaptive Linked Data-driven User Interfaces.
+
+Ali Khalili ([@ali1k](https://github.com/ali1k/))
+
 ## Persisting data indexed for fast searches
 
 [LevelGraph](http://levelgraph.io) uses [hexastore](http://www.vldb.org/pvldb/1/1453965.pdf) approach for indexing stored triples. Following this approach, LevelGraph uses six indices for every triple, in order to access them as fast as it is possible.
