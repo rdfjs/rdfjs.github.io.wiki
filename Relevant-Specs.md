@@ -2,6 +2,7 @@
 * [RDF Primer: High-level overview of RDF](http://www.w3.org/TR/rdf-primer/)  **[rdf-primer]**
 * [RDF 1.1 Concepts and Abstract Syntax](http://www.w3.org/TR/rdf11-concepts/) **[rdf11-concepts]**
 * [RDF Interfaces](http://www.w3.org/TR/rdf-interfaces/) **[rdf-interfaces]**
+* [Linked Data Platform](http://www.w3.org/TR/ldp/)
 * [RDF-Ext](http://bergos.github.io/rdf-ext-spec/)
 * [JSON-LD 1.0](http://www.w3.org/TR/json-ld/) **[json-ld]**
  * [JSON-LD 1.0 Processing Algorithms and API](http://www.w3.org/TR/json-ld-api/) **[json-ld-api]**
