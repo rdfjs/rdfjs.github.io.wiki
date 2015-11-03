@@ -354,3 +354,12 @@ When creating or browsing an RDFS or OWL vocabulary/ontology a javascript tool t
 [nidm] http://nidm.nidash.org/specs/nidm-results_110.html
 
 Nolan Nichols ([@nicholsn](https://github.com/nicholsn))
+
+
+## SPARQL Resulset Handler
+
+SPARQL (SELECT) results are available in several serializations: json, xml, csv, tsv. A wrapper for these serializations is needed to be able to easily build an interface that connects with any possibly SPARQL endpoint.
+Where these serializations are part of the SPARQL standard, error handling of SPARQL endpoints is not. Some endpoints may provide error messages in RDF, where others pass the error message via the http response text or via a header.
+A simple implementation that handles different methods for error handling, and that provides a wrapper around the different resultset serializations is available in the [YASR](http://yasr.yasgui.org) library.
+
+Laurens Rietveld ([@LaurensRietveld](https://github.com/LaurensRietveld/))
