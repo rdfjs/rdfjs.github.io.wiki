@@ -25,6 +25,7 @@
   * Range Requests [RFC7233](https://tools.ietf.org/html/rfc7233)
   * Caching [RFC7234](https://tools.ietf.org/html/rfc7234)
   * Authentication [RFC7235](https://tools.ietf.org/html/rfc7235)
+* HTTP/2.0 [RFC7540](https://tools.ietf.org/html/rfc7540)
 * [URI standard (7-bit encoding of IRIs)](http://tools.ietf.org/html/rfc3986) **[RFC 3986]**
 * [IRI standard (Unicode encoding of URIs)](http://tools.ietf.org/html/rfc3987) **[RFC 3987]**
 * [JSON](http://tools.ietf.org/html/rfc4627) **[RFC 4627]**
