@@ -347,10 +347,10 @@ Additional concerns that _might_ make sense to be solved in some way:
 Thomas Hoppe ([@vanthome](https://github.com/vanthome/)) 
 
 ## Generate Documentation for RDFS/OWL Vocabularies
-When creating or browsing an RDFS or OWL vocabulary/ontology a javascript tool to generate a static [ReSPec][1] styled specification document would be useful. Similar to the [LODE][2] toolkit but handled client-side, where special tags are used to populate title, editors, etc. We are doing something like this with python scripts and ReSpec for a data exchange standard in brain imaging ([NIDM][3]), but it isn't a general tool.
+When creating or browsing an RDFS or OWL vocabulary/ontology a javascript tool to generate a static [ReSPec][respec] styled specification document would be useful. Similar to the [LODE][lode] toolkit but handled client-side, where special tags are used to populate title, editors, etc. We are doing something like this with python scripts and ReSpec for a data exchange standard in brain imaging ([NIDM][nidm]), but it isn't a general tool.
 
-[1] http://www.w3.org/respec/
-[2] http://www.essepuntato.it/lode/
-[3] http://nidm.nidash.org/specs/nidm-results_110.html
+[respec] http://www.w3.org/respec/
+[lode] http://www.essepuntato.it/lode/
+[nidm] http://nidm.nidash.org/specs/nidm-results_110.html
 
-Nolan Nichols ([@nicholsn](https://github.com/nicholsn)
+Nolan Nichols ([@nicholsn](https://github.com/nicholsn))
