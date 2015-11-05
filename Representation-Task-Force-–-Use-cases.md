@@ -360,3 +360,8 @@ Where these serializations are part of the SPARQL standard, error handling of SP
 A simple implementation that handles different methods for error handling, and that provides a wrapper around the different resultset serializations is available in the [YASR](http://yasr.yasgui.org) library.
 
 Laurens Rietveld ([@LaurensRietveld](https://github.com/LaurensRietveld/))
+
+## YASGUI
+
+[YASGUI](http://yasgui.org) (Yet Another SPARQL GUI) is a SPARQL query editor that includes many of the features that developers are used to in IDEs. The features includes sharing queries via permalinks, syntax highlighting and checking, autocompletion functionality and rendering of SPARQL results in (pivot) tables and charts.
+Others can use YASGUI via the public website, or include it as JS library in their own projects.
