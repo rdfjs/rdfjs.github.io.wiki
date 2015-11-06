@@ -368,6 +368,6 @@ Others can use YASGUI via the public website, or include it as JS library in the
 
 ## SHACL
 
-The Shapes Constraint Language (SHACL) is an evolving W3C standard to describe structural constrains on RDF graphs. One aspect of SHACL is an extension mechanism that allows users to define almost arbitrary integrity checks in one of the supported extension languages. SPARQL is the only built-in extension language currently specified, but JavaScript should be another extension language. For this to work, a standard Graph API with the usual classes (Node, Literal, BlankNode, IRI) and the usual functions (findSPO) would be required. Input could be a graph encoded in JSON-LD.
+The Shapes Constraint Language (SHACL) is an evolving W3C standard to describe structural constraints on RDF graphs. One aspect of SHACL is an extension mechanism that allows users to define almost arbitrary integrity checks in one of the supported extension languages. SPARQL is the only built-in extension language currently specified, but JavaScript should be another extension language. For this to work, a standard Graph API with the usual classes (Node, Literal, BlankNode, IRI) and the usual functions (findSPO) would be required. Input could be a graph encoded in JSON-LD.
 
 Holger Knublauch (https://github.com/HolgerKnublauch) 
