@@ -5,6 +5,7 @@
 ## Goals
 - Collect use cases and code snippets
   - to find out typical usage patterns the design should support
+  - [Use cases wiki page](https://github.com/rdfjs/rdfjs.org/wiki/Representation-Task-Force-%E2%80%93-Use-cases)
 - Create a specification
 - Create a test suite
 
