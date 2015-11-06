@@ -371,3 +371,42 @@ Others can use YASGUI via the public website, or include it as JS library in the
 The Shapes Constraint Language (SHACL) is an evolving W3C standard to describe structural constraints on RDF graphs. One aspect of SHACL is an extension mechanism that allows users to define almost arbitrary integrity checks in one of the supported extension languages. SPARQL is the only built-in extension language currently specified, but JavaScript should be another extension language. For this to work, a standard Graph API with the usual classes (Node, Literal, BlankNode, IRI) and the usual functions (findSPO) would be required. Input could be a graph encoded in JSON-LD.
 
 Holger Knublauch (https://github.com/HolgerKnublauch) 
+
+
+## Index RDF data using JSON-LD Contexts
+
+By applying a JSON-LD context and indexing each object (at least on type and reverse relations (OPS)), it's possible to make a graph of data accessible to developers without exposing more details than necessary.
+
+Handling the data as a connected in-memory graph of plain JS objects is cheaper, more uniform and limits redundant choices (in code) for a specific solution. Of course, this is harder to do (if at all possible) for very diverse data, where you cannot expect uniformity in the choice of properties, datatypes, cardinalities etc. Still, this might be solvable by inference and/or error-correcting shapes checking performed on the full RDF prior to application consumption.
+
+It comes down to whether data shapes can be chosen up-front, or have to be made in each branch point of consumption code.
+
+It's possible to define a simple query and path traversal language upon this restricted view of RDF.
+
+References:
+
+http://json-ld.org/spec/latest/json-ld-connect/
+
+http://niklasl.github.io/rdfa-lab/examples/rdfa-api-comparisons.html
+
+Niklas Lindström ([@niklasl](https://github.com/niklasl))
+
+
+## Treating RDF as Plain Objects
+
+(N.B. this approach is mainly a stopgap solution and an experiment to challenge the conceived prerequisites for using RDF data in applications.)
+
+JSON-LD can itself be used as an in-memory representation of RDF, essentially bypassing the need to define a quad representation.
+
+Implementation (TriG to JSON-LD): https://github.com/niklasl/ldtr
+
+Arguments for this approach:
+
+* Turtle can be used instead of JSON as a serialization format for simple applications
+* This can be used as a "teaching aid" to show the isomorphism of different RDF serializations (up to a certain point, since there are minute differences between serializations).
+
+Note that this does not work for stream-based usage in general (unless the resulting object is built lazily using generators), and has educational drawbacks (since the notion of properties as real resources continues to be hidden away). See also my own arguments against this approach in another case, noting that consumers should be in control of resulting data shape: https://github.com/niklasl/rdfa-lab/wiki/RDFa-to-JSON-LD
+
+It is worth to consider the benefits though, and if they are valuable to users, consider various means of achieving this (with various underlying costs).
+
+Niklas Lindström ([@niklasl](https://github.com/niklasl))
