@@ -3,7 +3,7 @@ Its purpose is to understand each proposal and their pros and cons.
 
 # Use cases
 
-Detailed description and links to current implementations on [Use cases page](https://github.com/rdfjs/rdfjs.org/wiki/Use-cases)
+Detailed description and links to current implementations on [Use cases page](https://github.com/rdfjs/rdfjs.org/wiki/Representation-Task-Force-%E2%80%93-Use-cases)
 
 use case | parsers | serializers | other libs | applications
 ------------- | ------------- | ------------- | ------------ | ------------
