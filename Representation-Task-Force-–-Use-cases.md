@@ -1,4 +1,7 @@
 Please add your own use cases to this list.
+## JSON to/from any RDF
+
+A client or server application can access any LDPC or LDPR resource using the Accept header to request the preferred resource representation, but accepting any representation format including JSON-LD, Turtle, RDF/XML, N3, etc. But what the JavaScript client sees and uses is usually JSON-LD. 
 
 ## Turtle parser
 
