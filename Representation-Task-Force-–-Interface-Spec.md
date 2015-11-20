@@ -15,10 +15,12 @@
   - for IRIs, returns the IRI as a string
   - for blank nodes, returns the blank node name as a string (example: `_:blank3`)
   - for literals, returns the text value, unescaped, without language or type (example: `Brad Pitt`)
-- Must have a `.equals` method
+- Must have an `.equals` method
   - returns true if and only if the argument is a) of the same type b) has the same contents (value and, if applicable, type or language)
 
 ## Triples and quads
 - Must have `.subject`, `.predicate`, `.object` properties. Quads also have `.graph` (`undefined` for triples).
+- Must have an `.equals` method
+  - returns true if and only if the argument is a) of the same type b) has all components equal
 - All properties are IRIs, except for `.object`.
 - TODO: what about variables / triple (quad) patterns?
