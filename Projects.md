@@ -45,3 +45,5 @@ Original lists at:
 * https://github.com/niklasl
  * https://github.com/niklasl/rdfa-lab
  * https://github.com/niklasl/ldtr
+* https://github.com/openlink
+ * https://github.com/openlink/structured-data-sniffer
