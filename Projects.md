@@ -47,3 +47,5 @@ Original lists at:
  * https://github.com/niklasl/ldtr
 * https://github.com/openlink
  * https://github.com/openlink/structured-data-sniffer
+* https://github.com/Open-Initiative/
+ * https://github.com/Open-Initiative/LDP-framework
