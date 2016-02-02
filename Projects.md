@@ -51,3 +51,5 @@ Original lists at:
  * https://github.com/Open-Initiative/LDP-framework
 * https://github.com/blake-regalia
  * https://github.com/blake-regalia/graphy.js
+ * https://github.com/blake-regalia/spaz.js
+ * https://github.com/blake-regalia/volt
