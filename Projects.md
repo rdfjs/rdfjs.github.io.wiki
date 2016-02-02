@@ -49,3 +49,5 @@ Original lists at:
  * https://github.com/openlink/structured-data-sniffer
 * https://github.com/Open-Initiative/
  * https://github.com/Open-Initiative/LDP-framework
+* https://github.com/blake-regalia
+ * https://github.com/blake-regalia/graphy.js
