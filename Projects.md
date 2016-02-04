@@ -15,6 +15,8 @@ Original lists at:
  * https://github.com/pietercolpaert/jsonld-stream
 * https://github.com/digitalbazaar
  * https://github.com/digitalbazaar/jsonld.js
+ * https://github.com/digitalbazaar/jsonld-request
+ * https://github.com/digitalbazaar/jsonld-cli
  * https://github.com/digitalbazaar/jsonld-signatures
  * https://github.com/digitalbazaar/bedrock#bedrockjsonld
 * https://github.com/shexSpec
