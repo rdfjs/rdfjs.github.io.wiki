@@ -15,6 +15,7 @@
 * [Microdata to RDF – Second Edition](http://www.w3.org/TR/microdata-rdf/) **[microdata-rdf]**
 * [SPARQL 1.1 Query Language](http://www.w3.org/TR/sparql11-query/) **[sparql11-query]**
 * [RDF Dataset Normalization](http://json-ld.org/spec/latest/rdf-dataset-normalization/)
+* [Linked Data Signaures 1.0](https://web-payments.org/specs/source/ld-signatures/)
 * [The I-JSON Message Format (RFC7493)](https://tools.ietf.org/html/rfc7493) **[rfc7493]**
 * [JavaScript Object Notation (JSON) Text Sequences](https://tools.ietf.org/html/rfc7464) **[rfc7464]**
 
