@@ -16,8 +16,6 @@
 * [SPARQL 1.1 Query Language](http://www.w3.org/TR/sparql11-query/) **[sparql11-query]**
 * [RDF Dataset Normalization](http://json-ld.org/spec/latest/rdf-dataset-normalization/)
 * [Linked Data Signaures 1.0](https://web-payments.org/specs/source/ld-signatures/)
-* [The I-JSON Message Format (RFC7493)](https://tools.ietf.org/html/rfc7493) **[rfc7493]**
-* [JavaScript Object Notation (JSON) Text Sequences](https://tools.ietf.org/html/rfc7464) **[rfc7464]**
 
 # Tangential technologies
 * HTTP/1.1
@@ -31,3 +29,5 @@
 * [URI standard (7-bit encoding of IRIs)](http://tools.ietf.org/html/rfc3986) **[RFC 3986]**
 * [IRI standard (Unicode encoding of URIs)](http://tools.ietf.org/html/rfc3987) **[RFC 3987]**
 * [JSON](http://tools.ietf.org/html/rfc4627) **[RFC 4627]**
+* [The I-JSON Message Format (RFC7493)](https://tools.ietf.org/html/rfc7493) **[rfc7493]**
+* [JavaScript Object Notation (JSON) Text Sequences](https://tools.ietf.org/html/rfc7464) **[rfc7464]**
