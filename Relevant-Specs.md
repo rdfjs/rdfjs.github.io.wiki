@@ -16,6 +16,7 @@
 * [SPARQL 1.1 Query Language](http://www.w3.org/TR/sparql11-query/) **[sparql11-query]**
 * [RDF Dataset Normalization](http://json-ld.org/spec/latest/rdf-dataset-normalization/)
 * [Linked Data Signaures 1.0](https://web-payments.org/specs/source/ld-signatures/)
+* [Unique URIs for File Formats](https://www.w3.org/ns/formats/)
 
 # Tangential technologies
 * HTTP/1.1
