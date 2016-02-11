@@ -32,3 +32,4 @@
 * [JSON](http://tools.ietf.org/html/rfc4627) **[RFC 4627]**
 * [The I-JSON Message Format (RFC7493)](https://tools.ietf.org/html/rfc7493) **[rfc7493]**
 * [JavaScript Object Notation (JSON) Text Sequences](https://tools.ietf.org/html/rfc7464) **[rfc7464]**
+* [JSON Web Signature (JWS)](https://tools.ietf.org/html/rfc7515) **[RFC 7515]**
