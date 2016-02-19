@@ -57,3 +57,4 @@ Original lists at:
  * https://github.com/blake-regalia/volt
 * https://github.com/scienceai
  * https://github.com/scienceai/graph-rdfa-processor
+ * https://github.com/scienceai/jsonld-vis
