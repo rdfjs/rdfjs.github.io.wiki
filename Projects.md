@@ -55,3 +55,5 @@ Original lists at:
  * https://github.com/blake-regalia/graphy.js
  * https://github.com/blake-regalia/spaz.js
  * https://github.com/blake-regalia/volt
+* https://github.com/scienceai
+ * https://github.com/scienceai/graph-rdfa-processor
