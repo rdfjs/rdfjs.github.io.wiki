@@ -58,3 +58,5 @@ Original lists at:
 * https://github.com/scienceai
  * https://github.com/scienceai/graph-rdfa-processor
  * https://github.com/scienceai/jsonld-vis
+* https://github.com/rdf2h
+ * https://github.com/rdf2h/rdf2h
