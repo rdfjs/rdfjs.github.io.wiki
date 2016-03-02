@@ -14,6 +14,7 @@
 * [RDFa API](http://www.w3.org/TR/rdf-api/) **[RDF API]**
 * [Microdata to RDF – Second Edition](http://www.w3.org/TR/microdata-rdf/) **[microdata-rdf]**
 * [SPARQL 1.1 Query Language](http://www.w3.org/TR/sparql11-query/) **[sparql11-query]**
+* [SPARQL 1.1 Query Results JSON Format](https://www.w3.org/TR/sparql11-results-json/) **[sparql11-results-json]**
 * [RDF Dataset Normalization](http://json-ld.org/spec/latest/rdf-dataset-normalization/)
 * [Linked Data Signaures 1.0](https://web-payments.org/specs/source/ld-signatures/)
 * [Unique URIs for File Formats](https://www.w3.org/ns/formats/)
