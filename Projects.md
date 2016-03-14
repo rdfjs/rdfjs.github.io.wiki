@@ -62,3 +62,5 @@ Original lists at:
  * https://github.com/rdf2h/rdf2h
 * https://github.com/infolis
  * https://github.com/infolis/jsonld-rapper
+* https://github.com/ali1k
+ * https://github.com/ali1k/ld-r
