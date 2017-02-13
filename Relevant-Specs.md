@@ -1,3 +1,8 @@
+# RDFJS
+* [RDFJS Interface Specification (Low Level)](
+  https://github.com/rdfjs/representation-task-force/blob/master/interface-spec.md) (``./interface-spec.md``)
+  * [rdfjs/representation-task-force#74  "Name for the spec/standard"](https://github.com/rdfjs/representation-task-force/issues/74)
+
 # RDF
 * [RDF Primer: High-level overview of RDF](http://www.w3.org/TR/rdf-primer/)  **[rdf-primer]**
 * [RDF 1.1 Concepts and Abstract Syntax](http://www.w3.org/TR/rdf11-concepts/) **[rdf11-concepts]**
