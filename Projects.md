@@ -13,6 +13,7 @@ Original lists at:
  * https://github.com/LinkedDataFragments/Server.js
 * https://github.com/pietercolpaert
  * https://github.com/pietercolpaert/jsonld-stream
+ * https://github.com/pietercolpaert/ldfetch
 * https://github.com/digitalbazaar
  * https://github.com/digitalbazaar/jsonld.js
  * https://github.com/digitalbazaar/jsonld-request
