@@ -37,8 +37,8 @@ Original lists at:
  * https://github.com/antoniogarrote/rdfstore-js
 * https://github.com/nicola
  * https://github.com/nicola/simplerdf
-* https://github.com/Acubed
- * https://github.com/Acubed/node-rdf
+* https://github.com/awwright
+ * https://github.com/awwright/node-rdf
 * https://github.com/mcollina
  * https://github.com/mcollina/levelgraph
  * https://github.com/mcollina/levelgraph-n3
