@@ -66,3 +66,6 @@ Original lists at:
  * https://github.com/infolis/jsonld-rapper
 * https://github.com/ali1k
  * https://github.com/ali1k/ld-r
+* https://github.com/semantu
+ * https://github.com/semantu/LINCD
+
